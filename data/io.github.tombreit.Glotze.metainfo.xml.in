@@ -22,6 +22,9 @@
       <li>Download episodes to your Videos folder with a live progress indicator</li>
       <li>Per-broadcaster channel logos for quick visual scanning of results</li>
     </ul>
+    <p>
+        Glotze has no affiliation with the broadcasters.
+    </p>
   </description>
   <launchable type="desktop-id">io.github.tombreit.Glotze.desktop</launchable>
   <translation type="gettext">glotze</translation>
@@ -38,18 +41,6 @@
     <color type="primary" scheme_preference="light">#3584e4</color>
     <color type="primary" scheme_preference="dark">#1a5fb4</color>
   </branding>
-  <categories>
-    <category>AudioVideo</category>
-    <category>Video</category>
-    <category>Network</category>
-  </categories>
-  <keywords>
-    <keyword>ARD</keyword>
-    <keyword>ZDF</keyword>
-    <keyword>Mediathek</keyword>
-    <keyword>arte</keyword>
-    <keyword>broadcast</keyword>
-  </keywords>
   <!--
     Screenshots live in data/screenshots/ (see the README there). Flathub mirrors
     these HTTPS URLs at build time; it does not host the images, so each URL must
