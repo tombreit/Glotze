@@ -451,7 +451,7 @@ impl ResultRow {
         match state {
             ActionState::Done(_) => {
                 self.show_status_icon(
-                    "emblem-ok-symbolic",
+                    "object-select-symbolic",
                     "success",
                     &gettext("Download complete"),
                 );
