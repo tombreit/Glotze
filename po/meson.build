@@ -1,3 +1,3 @@
-i18n.gettext(gettext_package,
+i18n.gettext(meson.project_name(),
   preset: 'glib',
 )

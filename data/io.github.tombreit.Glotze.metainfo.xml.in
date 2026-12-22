@@ -24,6 +24,7 @@
     </ul>
   </description>
   <launchable type="desktop-id">io.github.tombreit.Glotze.desktop</launchable>
+  <translation type="gettext">glotze</translation>
   <developer id="io.github.tombreit">
     <name translate="no">Thomas Breitner</name>
   </developer>

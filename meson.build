@@ -18,11 +18,9 @@ prefix     = get_option('prefix')
 bindir     = prefix / get_option('bindir')
 datadir    = prefix / get_option('datadir')
 localedir  = prefix / get_option('localedir')
-pkgdatadir = datadir / 'glotze'
+pkgdatadir = datadir / meson.project_name()
 
-application_id  = 'io.github.tombreit.Glotze'
-bin_name        = 'glotze'
-gettext_package = bin_name
+application_id = 'io.github.tombreit.Glotze'
 
 cargo    = find_program('cargo', required: true)
 cargo_sh = find_program('build-aux' / 'cargo.sh')
@@ -45,13 +43,13 @@ custom_target(
   build_by_default: true,
   build_always_stale: true,  # meson can't track cargo's inputs; let cargo decide
   console: true,
-  output: bin_name,
+  output: meson.project_name(),
   install: true,
   install_dir: bindir,
   # Picked up by build.rs and re-exported as rustc env vars so src/config.rs
   # can read them via option_env!. See gtk-rs.org/.../i18n.html.
   env: {
-    'GETTEXT_PACKAGE': gettext_package,
+    'GETTEXT_PACKAGE': meson.project_name(),
     'LOCALEDIR'      : localedir,
     'PKGDATADIR'     : pkgdatadir,
     'APP_ID'         : application_id,
@@ -63,7 +61,7 @@ custom_target(
     cargo_target_dir,
     cargo_profile,
     rust_subdir,
-    bin_name,
+    meson.project_name(),
     '@OUTPUT@',
   ],
 )
