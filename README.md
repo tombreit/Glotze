@@ -228,13 +228,6 @@ manually on a tag; a manual run on a branch only builds):
 - The Glotze **App icon** — a [*TestChart similar to old TV testscreens*](https://commons.wikimedia.org/wiki/File:TestChart_similar_to_old_TV_testscreens.svg)
   from Wikimedia Commons, released under
   [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
-- Code, implementation and tooling inspiration:
-  - **[Gitte](https://codeberg.org/ckruse/Gitte)**
-  - **[Fractal](https://gitlab.gnome.org/World/fractal)**
-  - **[Shortwave](https://gitlab.gnome.org/World/Shortwave)**
-- Tech stack:
-  - **[gtk-rs](https://gtk-rs.org/)**
-  - **[Flatpak](https://flatpak.org/)**
 
 ## License
 
