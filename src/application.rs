@@ -15,7 +15,7 @@ pub fn run(app_id: &str) -> glib::ExitCode {
         register_dev_icon_path();
         install_app_actions(app);
         app.set_accels_for_action("app.quit", &["<Primary>q"]);
-        app.set_accels_for_action("app.about", &["<Primary>comma"]);
+        app.set_accels_for_action("window.close", &["<Primary>w"]);
         app.set_accels_for_action("win.search-focus", &["<Primary>f"]);
         app.set_accels_for_action("win.show-search", &["<Primary>1"]);
         app.set_accels_for_action("win.show-downloads", &["<Primary>2"]);
