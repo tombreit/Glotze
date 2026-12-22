@@ -18,10 +18,6 @@
 # Assembled GitHub Pages site
 /public/
 
-# Generated Flathub submission manifest + cargo-sources copy, pinned to a release
-# tag by scripts/gen-flathub-manifest.sh.
-/build-aux/flathub/
-
 # rustfmt backup files (when invoked with --backup).
 *.rs.bk
 
